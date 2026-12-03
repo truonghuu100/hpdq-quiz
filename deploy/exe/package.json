@@ -1,0 +1,7 @@
+{
+  "name": "hpdq-quiz-exe-builder",
+  "private": true,
+  "dependencies": {
+    "postject": "1.0.0-alpha.6"
+  }
+}

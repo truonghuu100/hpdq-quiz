@@ -1,0 +1,9 @@
+backend/.env
+backend/data.db
+firebase-config.js
+node_modules/
+dist/
+deploy/exe/node_modules/
+deploy/exe/package-lock.json
+deploy/exe/bin/
+deploy/exe/obj/

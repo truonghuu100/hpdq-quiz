@@ -1,4 +1,4 @@
-const API = "https://trainhpdq.onrender.com/api/quiz";
+const API = "/hpdq/quiz/api/quiz";
 let adminToken = sessionStorage.getItem("hpdqQuizAdminToken") || "";
 let currentSession = JSON.parse(sessionStorage.getItem("hpdqQuizSession") || "null");
 // Older single-admin sessions do not carry role metadata; require a fresh sign-in after the role migration.
@@ -76,7 +76,7 @@ export const HPDQFirebase={
     return ()=>{active=false;clearInterval(timer);};
   },
   async joinRoom(code,name){
-    const data=await request("/room/"+encodeURIComponent(code)+"/join",{method:"POST",body:JSON.stringify({name})});
+    const data=await request("/rooms/"+encodeURIComponent(code)+"/join",{method:"POST",body:JSON.stringify({name})});
     localStorage.setItem("hpdqQuizGuest:"+code,JSON.stringify({participantId:data.participantId,name:data.name}));
     return data;
   },

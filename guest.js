@@ -1,4 +1,4 @@
-import { HPDQFirebase } from "./firebase-live.js";
+import { HPDQFirebase } from "./firebase-live.js?v=20261201-gw-fix";
 const $=id=>document.getElementById(id);
 const params=new URLSearchParams(location.search);
 const initialCode=(params.get("room")||"").replace(/\D/g,"").slice(0,6);
